@@ -1,0 +1,24 @@
+/* Global styles reset and base */
+:root {
+  --primary-color: #3498db;
+  --dark-color: #2c3e50;
+  --light-bg: #f8f9fa;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', 'Roboto', Oxygen,
+    Ubuntu, Cantarell, sans-serif;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+  background-color: var(--light-bg);
+}
+
+#root {
+  min-height: 100vh;
+}
+
